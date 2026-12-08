@@ -4,9 +4,13 @@ A passionate MERN STACK || Software Engineer ||
 Email Me 👉 ✉️ priyanshikapse@gmail.com For Collaboration/Project or Anything Else. 😊😊
 
 🔭 I’m currently working on: VORKO
+
 🌱 I’m currently learning: FULL STACK DEVELOPMENT WITH DevOps
+
 💬 Ask me about: Collaboration, Tech Support
+
 📫 How to reach me: priyanshikapse@gmail.com
+
 ⚡ Fun fact: I Love Tech and Tech Love Me
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/priyanshi.kk) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/priyanshikapse/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyanshikapse@gmail.com) 
